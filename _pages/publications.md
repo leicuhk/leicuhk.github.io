@@ -9,8 +9,6 @@ redirect_from:
 ---
 Working Papers
 ======
-[W4] Tenghao Cai, **Lei Li**, and Tsung-Hui Chang, “[Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints](https://arxiv.org/pdf/2603.28283),” submitted to _IEEE Transactions on Mobile Computing_.
-
 [W3] Tenghao Cai, **Lei Li**, Shutao Zhang, and Tsung-Hui Chang, “[Toward Distributed User Scheduling and Coordinated Beamforming in Multi-Cell mmWave Networks: A Sensing-Assisted Framework](https://arxiv.org/abs/2603.28305),” submitted to _IEEE Transactions on Wireless Communications_.
 
 [W2] Kexin Zhang, Yanqing Xu, **Lei Li**, Ruisi He, Chao Shen, and Tsung-Hui Chang, “Joint Optimization of Target Scheduling and Beamforming Design in ISAC Networks,” submitted to _IEEE Transactions on Vehicular Technology_.
@@ -19,6 +17,8 @@ Working Papers
 
 Journal Papers
 ======
+[J11] Tenghao Cai, **Lei Li**, and Tsung-Hui Chang, “[Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints](https://arxiv.org/pdf/2603.28283),” accepted by _IEEE Transactions on Mobile Computing_, 2026.
+
 [J10] **Lei Li**, Yanqing Xu, Tenghao Cai, and Tsung-Hui Chang, “[Power Minimization in Pinching-Antenna Systems under Probabilistic LoS Blockage](https://ieeexplore.ieee.org/document/11516156),” _IEEE Wireless Communications Letters_, 2026.
 
 [J9] Qian Chen, **Lei Li**, Xiaodong Luo, and Tsung-Hui Chang, “[Transformer-Inspired Deep Adaptive CSI Sensing with Learnable Quantizer](https://ieeexplore.ieee.org/abstract/document/10919216)," _IEEE Transactions on Vehicular Technology_, 2025. 
