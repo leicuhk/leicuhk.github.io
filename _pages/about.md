@@ -18,6 +18,9 @@ Before joining CUHK-Shenzhen, I received the B.E. degree (Siyuan Honor Program) 
 
 News
 ======
+
+\[Sept. 2026\] Our paper "Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints” has been accepted by IEEE Transactions on Mobile Computing.
+
 \[May 2026\] Our paper "Power Minimization in Pinching-Antenna Systems under Probabilistic LoS Blockage" has been accepted by IEEE Wireless Communications Letters.
 
 \[Mar. 2026\] Our paper "QoS-Constrained Scheduling in Multi-Cell Multi-User MIMO Network" has been accepted by IEEE ICC 2026.
