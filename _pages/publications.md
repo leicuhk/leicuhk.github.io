@@ -19,7 +19,7 @@ Working Papers
 
 Journal Papers
 ======
-[J12] Jiantong Kang,  Yanqing Xu, **Lei Li**, and Tsung-Hui Chang, “Pinching Antenna-Assisted Downlink Cooperative Transmission,” accepted by _IEEE Wireless Communications Letters_.
+[J12] Jiantong Kang,  Yanqing Xu, **Lei Li**, and Tsung-Hui Chang, “Pinching Antenna-Assisted Downlink Cooperative Transmission,” accepted by _IEEE Wireless Communications Letters_, 2026.
 
 [J11] Tenghao Cai, **Lei Li**, and Tsung-Hui Chang, “[Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints](https://ieeexplore.ieee.org/document/11683671),” _IEEE Transactions on Mobile Computing_, 2026.
 
