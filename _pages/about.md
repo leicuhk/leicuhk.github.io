@@ -18,6 +18,7 @@ Before joining CUHK-Shenzhen, I received the B.E. degree (Siyuan Honor Program) 
 
 News
 ======
+\[Dec. 2026\] Our paper "Pinching Antenna-Assisted Downlink Cooperative Transmission" has been accepted by IEEE Wireless Communications Letters.
 
 \[Sept. 2026\] Our paper "Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints” has been accepted by IEEE Transactions on Mobile Computing.
 
