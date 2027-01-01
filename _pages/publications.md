@@ -17,32 +17,32 @@ Working Papers
 
 [W1] **Lei Li**, Yanqing Xu, Ye Xue, Feng Yin, Chao Shen, Rui Zhang, and Tsung-Hui Chang, “[PEMNet: Towards Autonomous and Enhanced Environment-Aware Mobile Networks](https://arxiv.org/abs/2601.11025),” submitted to _IEEE Communications Magazine_.
 
-Journal Papers
+Journal Papers (\*Corresponding Author)
 ======
-[J12] Jiantong Kang,  Yanqing Xu, **Lei Li**, and Tsung-Hui Chang, “Pinching Antenna-Assisted Downlink Cooperative Transmission,” accepted by _IEEE Wireless Communications Letters_, 2026.
+[J12] Jiantong Kang,  Yanqing Xu\*, **Lei Li**, and Tsung-Hui Chang\*, “Pinching Antenna-Assisted Downlink Cooperative Transmission,” accepted by _IEEE Wireless Communications Letters_, 2026.
 
-[J11] Tenghao Cai, **Lei Li**, and Tsung-Hui Chang, “[Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints](https://ieeexplore.ieee.org/document/11683671),” _IEEE Transactions on Mobile Computing_, 2026.
+[J11] Tenghao Cai, **Lei Li\***, and Tsung-Hui Chang, “[Distributed User Scheduling in Multi-Cell MIMO O-RAN with QoS Constraints](https://ieeexplore.ieee.org/document/11683671),” _IEEE Transactions on Mobile Computing_, 2026.
 
-[J10] **Lei Li**, Yanqing Xu, Tenghao Cai, and Tsung-Hui Chang, “[Power Minimization in Pinching-Antenna Systems under Probabilistic LoS Blockage](https://ieeexplore.ieee.org/document/11516156),” _IEEE Wireless Communications Letters_, 2026.
+[J10] **Lei Li**, Yanqing Xu, Tenghao Cai, and Tsung-Hui Chang\*, “[Power Minimization in Pinching-Antenna Systems under Probabilistic LoS Blockage](https://ieeexplore.ieee.org/document/11516156),” _IEEE Wireless Communications Letters_, 2026.
 
-[J9] Qian Chen, **Lei Li**, Xiaodong Luo, and Tsung-Hui Chang, “[Transformer-Inspired Deep Adaptive CSI Sensing with Learnable Quantizer](https://ieeexplore.ieee.org/abstract/document/10919216)," _IEEE Transactions on Vehicular Technology_, 2025. 
+[J9] Qian Chen, **Lei Li\***, Xiaodong Luo, and Tsung-Hui Chang, “[Transformer-Inspired Deep Adaptive CSI Sensing with Learnable Quantizer](https://ieeexplore.ieee.org/abstract/document/10919216)," _IEEE Transactions on Vehicular Technology_, 2025. 
 
-[J8] **Lei Li**, Jiawei Zhang, and Tsung-Hui Chang, “[Beamforming Optimization for Robust Sensing and Communication in Dynamic Mmwave MIMO Networks](https://ieeexplore.ieee.org/document/10845207)," _IEEE Journal on Selected Areas in Communications_, 2025. 
+[J8] **Lei Li**, Jiawei Zhang, and Tsung-Hui Chang\*, “[Beamforming Optimization for Robust Sensing and Communication in Dynamic Mmwave MIMO Networks](https://ieeexplore.ieee.org/document/10845207)," _IEEE Journal on Selected Areas in Communications_, 2025. 
 
-[J7] Kexin Zhang, **Lei Li**, Chao Shen, Ruisi He, and Tsung-Hui Chang, “[Joint Fronthaul Compression and Power Allocation Optimization for Networked ISAC](https://ieeexplore.ieee.org/document/10818419)," _IEEE Transactions on Vehicular Technology_, 2024.
+[J7] Kexin Zhang, **Lei Li**, Chao Shen, Ruisi He, and Tsung-Hui Chang\*, “[Joint Fronthaul Compression and Power Allocation Optimization for Networked ISAC](https://ieeexplore.ieee.org/document/10818419)," _IEEE Transactions on Vehicular Technology_, 2024.
 
-[J6] **Lei Li**, Xing Zeng, Ya-Feng Liu, Yanqing Xu, and Tsung-Hui Chang, “[CSI Sensing from Heterogeneous User Feedbacks: A Constrained Phase Retrieval Approach](https://ieeexplore.ieee.org/document/10056863)," _IEEE Transactions on Wireless Communications_, 2023. 
+[J6] **Lei Li**, Xing Zeng, Ya-Feng Liu, Yanqing Xu, and Tsung-Hui Chang\*, “[CSI Sensing from Heterogeneous User Feedbacks: A Constrained Phase Retrieval Approach](https://ieeexplore.ieee.org/document/10056863)," _IEEE Transactions on Wireless Communications_, 2023. 
 
-[J5] **Lei Li**, Minghe Zhu, Shuqiang Xia, and Tsung-Hui Chang, “[Downlink CSI Recovery in Massive MIMO Systems by Proactive Sensing](https://ieeexplore.ieee.org/document/9979723)," _IEEE Wireless Communications Letters_, 2023.
+[J5] **Lei Li**, Minghe Zhu, Shuqiang Xia, and Tsung-Hui Chang\*, “[Downlink CSI Recovery in Massive MIMO Systems by Proactive Sensing](https://ieeexplore.ieee.org/document/9979723)," _IEEE Wireless Communications Letters_, 2023.
 
-[J4] **Lei Li**, Tsung-Hui Chang, and Shu Cai, 
+[J4] **Lei Li**, Tsung-Hui Chang\*, and Shu Cai, 
 “[UAV Positioning and Power Control for Two-Way Wireless Relaying](https://ieeexplore.ieee.org/document/8891916)," _IEEE Transactions on Wireless Communications,_ 2020.
 
-[J3] Minghe Zhu, **Lei Li**, Shuqiang Xia, and Tsung-Hui Chang, “[Information and Sensing Beamforming Optimization for Multi-User Multi-Target MIMO ISAC Systems](https://link.springer.com/article/10.1186/s13634-023-00972-w)," _EURASIP Journal on Advances in Signal Processing,_ 2023.
+[J3] Minghe Zhu, **Lei Li**, Shuqiang Xia, and Tsung-Hui Chang\*, “[Information and Sensing Beamforming Optimization for Multi-User Multi-Target MIMO ISAC Systems](https://link.springer.com/article/10.1186/s13634-023-00972-w)," _EURASIP Journal on Advances in Signal Processing,_ 2023.
 
-[J2] Shuai Li, **Lei Li**, Bo Liu et al., “[High Precision Fast Direction-of-Arrival Estimation Method for Planar Array](https://spj.science.org/doi/10.34133/space.0019)," _Space: Science & Technology,_ 2023.
+[J2] Shuai Li\*, **Lei Li**, Bo Liu et al., “[High Precision Fast Direction-of-Arrival Estimation Method for Planar Array](https://spj.science.org/doi/10.34133/space.0019)," _Space: Science & Technology,_ 2023.
 
-[J1] 蔡腾浩, **李磊**, 张纵辉, “基于干扰泄露控制和深度学习的分布式多点协作传输设计与优化," _移动通信,_ 2023.
+[J1] 蔡腾浩, **李磊**, 张纵辉\*, “基于干扰泄露控制和深度学习的分布式多点协作传输设计与优化," _移动通信,_ 2023.
 
 
 
